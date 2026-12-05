@@ -71,7 +71,7 @@ p{margin:0 0 1rem}
 .hero__tagline{font:italic 400 clamp(1.2rem,4.6vw,1.5rem)/1.35 var(--print);color:var(--muted);margin:0;max-width:30ch}
 .hero__actions .btn--papel{background:var(--vinho);color:var(--papel);border-color:var(--vinho)}
 .hero__actions .btn--papel:hover{background:var(--vinho-2)}
-.hero__award{display:flex;align-items:center;gap:.5rem;margin:0;font:600 .95rem/1.3 var(--sans);color:var(--vinho)}
+.hero__award{display:flex;align-items:flex-end;gap:.6rem;margin:0;font:600 .95rem/1.3 var(--sans);color:var(--vinho)}
 .hero__award-badge{flex:none;width:1.9rem;height:auto;display:block}
 .btn--ghostlight{color:var(--vinho);border-color:var(--vinho)}
 .btn--ghostlight:hover{background:var(--vinho);color:var(--papel)}
