@@ -1,0 +1,16 @@
+categoria,nome_pt,nome_en,preco,descricao_pt,descricao_en,ativo
+carnes,Bifinhos de porco transmontano com castanhas (cachaço),Trás-os-Montes pork neck steaks with chestnuts,21,,,sim
+carnes,Condessa transmontana deitada no milho (secretos),Trás-os-Montes pork “condessa” (secretos) on cornbread,21,,,sim
+carnes,Entrecosto de porco transmontano,Trás-os-Montes pork ribs,21,,,sim
+carnes,Maminhas da Maronesa,Maminhas da Maronesa,24,,Maronesa beef tri-tip,sim
+carnes,Postas de alcatra de Maronesa,Postas de alcatra de Maronesa,25,,Maronesa beef rump steaks,sim
+carnes,Entrecôte de vitela,Veal entrecôte,26,,,sim
+carnes,Medalhões de vitela na cama duriense,Veal medallions on a Douro-style bed,30,,,sim
+carnes,Cordeiro grelhado,Grilled lamb,30,,,sim
+carnes,Cabrito grelhado,Grilled kid goat,30,,,sim
+peixe,Salmão aromatizado grelhado,Grilled seasoned salmon,24,"Com arroz de fumeiro, batatas aromatizadas e legumes ou salada","With fumeiro rice, seasoned potatoes, and vegetables or salad",sim
+peixe,Bacalhau à Fonte Nova,Bacalhau à Fonte Nova,26,Com batata frita caseira e molho de cebolada,Codfish with homemade fries and onion sauce,sim
+acompanhamentos,Arroz de fumeiro,Arroz de fumeiro (rice cooked with smoked meats),,,,sim
+acompanhamentos,Batatas aromatizadas (assadas ou cozidas com ervas),Seasoned potatoes (roasted or boiled with herbs),,,,sim
+acompanhamentos,Legumes ou salada,Vegetables or salad,,,,sim
+acompanhamentos,Puré de maçã,Apple purée,,,,sim
